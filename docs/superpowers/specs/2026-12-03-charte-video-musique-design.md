@@ -1,0 +1,71 @@
+# Charte Vidéo Musique — document de conception
+
+Date : 2026-12-03 · Statut : brouillon, à approuver
+
+## 1. Intention et pourquoi
+
+Chris veut une charte qui encadre **toutes ses vidéos de production et d'illustration musicale**, dans la même mentalité que la *Charte Évidence* (premium, minimaliste, émotionnelle, inspirée du studio tekiyo), et une **méthode répétable** : à chaque morceau, Chris donne un style musical ; Claude récupère et génère les images/vidéos adaptées, les découpe et monte la vidéo.
+
+Chris n'est pas professionnel du motion : la charte doit porter le savoir-faire (rythme, cadrage, lumière) à sa place.
+
+Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des artistes** — des personnes à l'écran, une impression de tournage réel, pas des formes abstraites ni une forme d'onde sur pochette.
+
+## 2. Objectifs
+
+- Une charte écrite, publiée comme la Charte Évidence (document partageable), sœur de celle-ci.
+- Une fiche « recette » par style musical (couleurs, lieux, type de personne, densité de coupes, prompts IA, mots-clés de recherche).
+- Un pipeline de production : style + morceau audio → vidéo montée sur le rythme, avec signature de fin identique.
+- Un skill réutilisable (comme `charte-evidence`) pour que chaque future session applique la charte et le pipeline.
+
+## 3. Non-objectifs
+
+- Pas de distribution, publication automatique ni planification sur les réseaux.
+- Pas de clips tournés en vrai (pas de logistique de tournage).
+- Pas d'outil graphique/app : la production se fait par Claude, à la demande.
+
+## 4. Anti-objectifs (échec même si ça « marche »)
+
+- Utiliser des images ou vidéos protégées par le droit d'auteur (exclu : publier = diffuser ; risque de retrait et d'avertissement de chaîne).
+- Un rendu « banque d'images » générique ou clipart — contraire à la Charte Évidence.
+- Une forme d'onde/spectre posée sur une pochette (jugé daté).
+- Des visages incohérents *à l'intérieur* d'un même clip (le personnage doit rester le même pendant un morceau).
+
+## 5. Contraintes
+
+- **Sources autorisées uniquement** : banques libres (Pexels, Pixabay, éventuellement Mixkit/Coverr) + génération IA.
+- **Visages** : différents à chaque morceau (choix de Chris) ; cohérents au sein d'un morceau.
+- **Réseau de la session cloud** : les sites d'images (Pexels, Pixabay, Unsplash, Wikimedia) sont actuellement refusés par le proxy → il faut autoriser les hôtes et fournir une clé API Pexels (via le formulaire de secret, jamais dans le chat).
+- **Outils présents** : ffmpeg/ffprobe disponibles. Pas de bibliothèque d'analyse audio (librosa absente) — installable via pip.
+- **IA** : génération d'images et de courts clips via un connecteur (ElevenLabs creative disponible ; Kling non connecté). Les générations coûtent des crédits.
+- **Charte Évidence en vigueur** : un seul accent, une seule police, grain/texture, ease-out 400–800 ms, flou → net, un mot par plan pour les accroches, signature identique à la fin.
+
+## 6. Approches envisagées
+
+1. **100 % banques libres** — rapide, gratuit ; mais rendu générique, contraire à « jamais de stock ».
+2. **100 % IA** — unique et cohérent ; mais coûteux en crédits, mouvement moins naturel.
+3. **Mélange (retenu par Chris)** — images/plans clés de l'artiste générés par IA (identité, visage du morceau) + plans libres pour le mouvement, les lieux et les textures ; montage sur le rythme avec ffmpeg.
+
+## 7. Ce qui est décidé
+
+- Approche 3 (mélange).
+- Rendu clip : une personne à l'écran dans chaque vidéo ; plans de performance (chant, gestes, regard caméra, silhouette).
+- Visages différents par morceau.
+- Rendu cinéma : grain argentique, faible profondeur de champ, lumière naturelle ou néon selon le style, points de vue inhabituels.
+- Rythme : couplets en plans larges et lents (coupe ~8 temps), refrains serrés (coupe ~4 temps), un mot par plan pour les accroches ; signature de fin identique sur toutes les vidéos.
+- Une fiche recette par style musical.
+
+## 8. Propositions de Claude (à valider pendant la lecture)
+
+- Formats livrés par défaut : 9:16 (Reels/TikTok/Shorts) et 16:9 (YouTube), 1080p, 24 ou 25 i/s pour l'effet cinéma.
+- Durée par défaut : extrait de 30–45 s pour le 9:16, morceau complet pour le 16:9.
+- Styles couverts au départ : à confirmer avec Chris (proposition : drill, afro, R&B, rap mélodique, lo-fi, électro).
+- Dossier de production par morceau : `audio/`, `sources/` (avec fichier de provenance et licence de chaque plan), `ia/`, `montage/`, `export/`.
+- Détection du rythme par analyse audio (BPM + temps forts) ; le BPM saisi par Chris prime s'il est donné.
+- Signature de fin : à définir (nom/logo de Chris sur fond noir doux, 1,5 s).
+
+## 9. Laissé au constructeur
+
+- Choix exact des outils IA et des modèles selon disponibilité et coût.
+- Script de montage (structure, nommage, paramètres ffmpeg).
+- Bibliothèque d'analyse du rythme.
+- Mise en page et publication du document de charte.
