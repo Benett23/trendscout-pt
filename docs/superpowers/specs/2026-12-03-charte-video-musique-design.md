@@ -15,6 +15,7 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Une charte écrite, publiée comme la Charte Évidence (document partageable), sœur de celle-ci.
 - Une fiche « recette » par style musical (couleurs, lieux, type de personne, densité de coupes, prompts IA, mots-clés de recherche).
 - Un pipeline de production : style + morceau audio → vidéo montée sur le rythme, avec signature de fin identique.
+- Une fiche personnage de la mascotte : apparence, style vestimentaire, attitude, images de référence validées, prompt de base.
 - Un skill réutilisable (comme `charte-evidence`) pour que chaque future session applique la charte et le pipeline.
 
 ## 3. Non-objectifs
@@ -28,12 +29,12 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Utiliser des images ou vidéos protégées par le droit d'auteur (exclu : publier = diffuser ; risque de retrait et d'avertissement de chaîne).
 - Un rendu « banque d'images » générique ou clipart — contraire à la Charte Évidence.
 - Une forme d'onde/spectre posée sur une pochette (jugé daté).
-- Des visages incohérents *à l'intérieur* d'un même clip (le personnage doit rester le même pendant un morceau).
+- Une mascotte qui change de visage d'une vidéo à l'autre : l'identité visuelle repose sur sa reconnaissance.
 
 ## 5. Contraintes
 
 - **Sources autorisées uniquement** : banques libres (Pexels, Pixabay, éventuellement Mixkit/Coverr) + génération IA.
-- **Visages** : différents à chaque morceau (choix de Chris) ; cohérents au sein d'un morceau.
+- **Mascotte** : un personnage fictif créé par IA, le même dans presque toutes les vidéos (choix de Chris, remplace « un visage différent par morceau »). Exige un outil IA capable de reproduire un personnage à partir d'images de référence.
 - **Réseau de la session cloud** : les sites d'images (Pexels, Pixabay, Unsplash, Wikimedia) sont actuellement refusés par le proxy → il faut autoriser les hôtes et fournir une clé API Pexels (via le formulaire de secret, jamais dans le chat).
 - **Outils présents** : ffmpeg/ffprobe disponibles. Pas de bibliothèque d'analyse audio (librosa absente) — installable via pip.
 - **IA** : génération d'images et de courts clips via un connecteur (ElevenLabs creative disponible ; Kling non connecté). Les générations coûtent des crédits.
@@ -49,7 +50,8 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 
 - Approche 3 (mélange).
 - Rendu clip : une personne à l'écran dans chaque vidéo ; plans de performance (chant, gestes, regard caméra, silhouette).
-- Visages différents par morceau.
+- Une mascotte IA récurrente, présente dans presque toutes les vidéos ; c'est l'identité visuelle de la chaîne. Sa conception (fiche personnage + images de référence) est le premier livrable.
+- Les plans libres ne montrent jamais de visage net (mains, foules, lieux, silhouettes), pour ne pas concurrencer la mascotte.
 - Rendu cinéma : grain argentique, faible profondeur de champ, lumière naturelle ou néon selon le style, points de vue inhabituels.
 - Rythme : couplets en plans larges et lents (coupe ~8 temps), refrains serrés (coupe ~4 temps), un mot par plan pour les accroches ; signature de fin identique sur toutes les vidéos.
 - Une fiche recette par style musical.
