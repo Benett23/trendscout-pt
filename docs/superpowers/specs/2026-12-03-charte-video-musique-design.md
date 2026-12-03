@@ -57,6 +57,14 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Rythme : couplets en plans larges et lents (coupe ~8 temps), refrains serrés (coupe ~4 temps), un mot par plan pour les accroches ; signature de fin identique sur toutes les vidéos.
 - Une fiche recette par style musical.
 
+## 7 bis. Trois formats de vidéo (validés par Chris après analyse de 3 vidéos de référence)
+
+1. **Clip** (réf. clip de rue nocturne) — Nova au masque en performance, figurants/foule, noir et blanc très contrasté ou néon selon le style, caméra épaule en légère contre-plongée ; coupes calées sur 8 temps en couplet, 4 en refrain ; transitions par image noire ou blanche d'une frame ; paroles en petit texte centré. Matière : IA + plans libres.
+2. **Session studio** (réf. chambre-studio ambrée) — un plan quasi continu du studio de Chris filmé au téléphone, lumière chaude tungstène, pénombre ; incrustations de captures de plugins / de l'écran du logiciel et petit texte manuscrit. Matière : vidéo fournie par Chris.
+3. **Logiciel en 3D** (réf. écran incliné sur fond noir) — enregistrement d'écran du projet de Chris, mis en perspective (point de vue rasant), monochrome sur fond noir, un seul mouvement lent, pistes qui prennent du relief. Matière : enregistrement d'écran fourni par Chris.
+
+Les trois finissent par la même signature « Chris ». Les vidéos de référence ne sont jamais réutilisées dans les montages.
+
 ## 8. Décisions complémentaires (validées par Chris le 2026-12-03)
 
 - Pas de synchro labiale au départ : Nova est présente (regard, gestes, attitude), elle ne chante pas à l'écran.
