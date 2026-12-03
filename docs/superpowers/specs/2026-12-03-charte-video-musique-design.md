@@ -51,6 +51,7 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Approche 3 (mélange).
 - Rendu clip : une personne à l'écran dans chaque vidéo ; plans de performance (chant, gestes, regard caméra, silhouette).
 - Une mascotte IA récurrente, présente dans presque toutes les vidéos ; c'est l'identité visuelle de la chaîne. Sa conception (fiche personnage + images de référence) est le premier livrable.
+- Concept retenu : **« Nova au masque »** (mélange choisi par Chris). Personnage réaliste, crâne rasé, trait de peinture bleu accent sous l'œil ; porte un masque minimaliste blanc mat / verre dépoli. Proposition de Claude : masquée la majeure partie du clip, elle retire le masque à un moment clé (dernier refrain ou drop) — le visage révélé est rare, ce qui crée l'émotion et limite les plans où le visage doit rester identique.
 - Les plans libres ne montrent jamais de visage net (mains, foules, lieux, silhouettes), pour ne pas concurrencer la mascotte.
 - Rendu cinéma : grain argentique, faible profondeur de champ, lumière naturelle ou néon selon le style, points de vue inhabituels.
 - Rythme : couplets en plans larges et lents (coupe ~8 temps), refrains serrés (coupe ~4 temps), un mot par plan pour les accroches ; signature de fin identique sur toutes les vidéos.
