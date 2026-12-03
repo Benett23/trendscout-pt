@@ -1,6 +1,6 @@
 # Charte Vidéo Musique — document de conception
 
-Date : 2026-12-03 · Statut : brouillon, à approuver
+Date : 2026-12-03 · Statut : en attente d'approbation finale
 
 ## 1. Intention et pourquoi
 
@@ -57,14 +57,16 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Rythme : couplets en plans larges et lents (coupe ~8 temps), refrains serrés (coupe ~4 temps), un mot par plan pour les accroches ; signature de fin identique sur toutes les vidéos.
 - Une fiche recette par style musical.
 
-## 8. Propositions de Claude (à valider pendant la lecture)
+## 8. Décisions complémentaires (validées par Chris le 2026-12-03)
 
-- Formats livrés par défaut : 9:16 (Reels/TikTok/Shorts) et 16:9 (YouTube), 1080p, 24 ou 25 i/s pour l'effet cinéma.
-- Durée par défaut : extrait de 30–45 s pour le 9:16, morceau complet pour le 16:9.
-- Styles couverts au départ : à confirmer avec Chris (proposition : drill, afro, R&B, rap mélodique, lo-fi, électro).
-- Dossier de production par morceau : `audio/`, `sources/` (avec fichier de provenance et licence de chaque plan), `ia/`, `montage/`, `export/`.
-- Détection du rythme par analyse audio (BPM + temps forts) ; le BPM saisi par Chris prime s'il est donné.
-- Signature de fin : à définir (nom/logo de Chris sur fond noir doux, 1,5 s).
+- Pas de synchro labiale au départ : Nova est présente (regard, gestes, attitude), elle ne chante pas à l'écran.
+- Budget : ~6 plans IA par vidéo, le reste en plans libres ; le 16:9 réutilise et réordonne les plans du 9:16.
+- Chris fournit : fichier audio + style ; paroles et minutages des refrains si possible (sinon détection automatique, moins fiable).
+- Validation : Chris valide la liste des plans (et le look) avant toute dépense de crédits, puis le montage final.
+- Styles de départ : drill, afro, R&B, rap mélodique, lo-fi, électro.
+- Signature de fin : le nom de Chris, Inter Medium, blanc sur noir doux #111, flou → net, 1,5 s, identique sur toutes les vidéos.
+- Formats (proposition de Claude, non contestée) : 9:16 et 16:9, 1080p, 24/25 i/s ; extrait 30–45 s en 9:16, morceau complet en 16:9.
+- Dossier de production par morceau : `audio/`, `sources/` (avec provenance et licence de chaque plan), `ia/`, `montage/`, `export/`.
 
 ## 9. Laissé au constructeur
 
