@@ -64,7 +64,7 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Chris fournit : fichier audio + style ; paroles et minutages des refrains si possible (sinon détection automatique, moins fiable).
 - Validation : Chris valide la liste des plans (et le look) avant toute dépense de crédits, puis le montage final.
 - Styles de départ : drill, afro, R&B, rap mélodique, lo-fi, électro.
-- Signature de fin : le nom de Chris, Inter Medium, blanc sur noir doux #111, flou → net, 1,5 s, identique sur toutes les vidéos.
+- Signature de fin : « Chris », Inter Medium, blanc sur noir doux #111, flou → net, 1,5 s, identique sur toutes les vidéos.
 - Formats (proposition de Claude, non contestée) : 9:16 et 16:9, 1080p, 24/25 i/s ; extrait 30–45 s en 9:16, morceau complet en 16:9.
 - Dossier de production par morceau : `audio/`, `sources/` (avec provenance et licence de chaque plan), `ia/`, `montage/`, `export/`.
 
