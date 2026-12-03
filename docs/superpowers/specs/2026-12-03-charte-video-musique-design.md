@@ -62,6 +62,7 @@ Style visé (choix de Chris) : **visualiseurs façon vrai clip tourné avec des 
 - Pas de synchro labiale au départ : Nova est présente (regard, gestes, attitude), elle ne chante pas à l'écran.
 - Budget : ~6 plans IA par vidéo, le reste en plans libres ; le 16:9 réutilise et réordonne les plans du 9:16.
 - Chris fournit : fichier audio + style ; paroles et minutages des refrains si possible (sinon détection automatique, moins fiable).
+- Vidéo de référence (facultative, certains morceaux seulement) : Chris peut joindre un exemple de vidéo. Elle sert uniquement d'inspiration — rythme des coupes, cadrages, lumière, ambiance — analysée (images clés, rythme de montage) pour en tirer la liste des plans. Aucun extrait de cette vidéo n'est réutilisé dans le montage. De préférence en fichier : les liens YouTube/Instagram ne sont pas lisibles depuis la session cloud.
 - Validation : Chris valide la liste des plans (et le look) avant toute dépense de crédits, puis le montage final.
 - Styles de départ : drill, afro, R&B, rap mélodique, lo-fi, électro.
 - Signature de fin : « Chris », Inter Medium, blanc sur noir doux #111, flou → net, 1,5 s, identique sur toutes les vidéos.
